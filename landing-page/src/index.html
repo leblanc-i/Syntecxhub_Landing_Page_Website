@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Busy Bar - Landing Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="css/output.css">
+</head>
+
+<body>
+	<video src="assets/images/welcome.mp4" muted autoplay loop
+		class="absolute -z-10 object-cover h-screen w-screen"></video>
+	<header class="min-h-screen flex flex-col container mx-auto">
+		<nav class="container mx-auto pt-4">
+			<div class="flex items-center justify-between">
+				<ul class="gap-5 hidden cursor-pointer md:flex">
+					<li class="text-red-400 text-xl">BUSY Bar</li>
+          <a href="#footer"><li class="underline underline-offset-2 hover:underline-offset-4 hover:text-red-400">Shop</li></a>
+          <a href="#footer"><li class="underline underline-offset-2 hover:underline-offset-4 hover:text-red-400">Download</li></a>
+					<a href="#footer"><li class="underline underline-offset-2 hover:underline-offset-4 hover:text-red-400">Blog</li></a>
+				</ul>
+				<a href="#">
+					<img src="assets/images/badge.svg" alt="badge"
+						class="grayscale-100 hover:grayscale-0 duration-200 hover:-translate-y-1 md:w-52 w-32">
+				</a>
+			</div>
+		</nav>
+		<main class="mx-auto max-w-137.5 text-xl mt-[40vh] grow">
+			<p class="text-sm px-4 md:px-0 md:text-xl">
+				<span class="font-bold">BUSY Bar</span> is a productivity multi-tool device with an LED pixel display.
+        Focu﻿s timer with distraction blocking feature on your phone and PC.
+        Fully customizable, open-source, and smart home ready.
+			</p>
+			<button
+				class="bg-orange-500 text-white px-14 py-4 rounded-lg hover:bg-black duration-300 cursor-pointer mx-auto block mt-10">ORDER</button>
+		</main>
+		<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 pb-5 opacity-80 mt-30 md:mt-10">
+			<div class="outils flex items-start gap-3">
+				<img src="assets/images/feature-one.svg" alt="outils" class="w-14">
+				<div class="content">
+					<h4 class="mb-1.5 text-xl">Productivity tool</h4>
+					<p class="text-sm">Distraction blocker, custom BUSY message, focus timer, cross-platform sync</p>
+				</div>
+			</div>
+			<div class="applis flex items-start gap-3">
+				<img src="assets/images/feature-two.svg" alt="applis" class="w-14">
+				<div class="content">
+					<h4 class="mb-1.5 text-xl">Apps and integration</h4>
+					<p class="text-sm">App Library, connection to 3rd-party software, in﻿tegrations with calendar events and calls</p>
+				</div>
+			</div>
+			<div class="support flex items-start gap-3">
+				<img src="assets/images/feature-three.svg" alt="support" class="w-14">
+				<div class="content">
+					<h4 class="mb-1.5 text-xl">Smart home support</h4>
+					<p class="text-sm">Connect to Google Home and Apple Home via t﻿he Matter protocol</p>
+				</div>
+			</div>
+			<div class="dev flex items-start gap-3">
+				<img src="assets/images/feature-four.svg" alt="dev" class="w-14">
+				<div class="content">
+					<h4 class="mb-1.5 text-xl">Developer-friendly</h4>
+					<p class="text-sm">Open HTTP API, open-source SDK, Python / Go / JavaScript libs, MQTT, no vendor lock-in</p>
+				</div>
+			</div>
+		</section>
+	</header>
+  <section class="flex min-h-screen">
+    <div class="left_content md:w-1/2 flex items-center p-10">
+      <div class="content">
+        <h5 class="text-5xl">Show you’re BUSY</h5>
+        <p class="text-xl mt-5">Stop others from interrupting your deep focus. The display shows you’re busy and when you’ll be free again.</p>
+        <div class="middle flex flex-col items-center md:flex-row md:items-end mt-10">
+          <img src="assets/images/demo-one.png" class="w-32 h-32 object-contain" alt="one">
+          <div class="demo-one">
+            <h5 class="text-xl mt-1">Instant activation</h5>
+            <p class="text-sm">Start and stop the BUSY status manually with a large button. Works comple﻿tely offline, with no extra software required.</p>
+          </div>
+        </div>
+        <div class="bottom flex flex-col items-center md:flex-row md:items-end mt-10">
+          <img src="assets/images/demo-two.png" class="w-32 h-32 object-contain" alt="two">
+          <div class="demo-two">
+            <h5 class="text-xl mt-1">Set timer</h5>
+            <p class="text-sm">Set an optional expiration timer BUSY using the scroll wheel t o let others know when you’ll be available again.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="relative w-1/2 hidden md:flex">
+      <video src="assets/images/busy.mp4" muted autoplay loop
+		    class="absolute -z-10 object-cover h-screen w-screen"></video>
+    </div>
+  </section>
+  <footer id="footer" class="bg-black text-white">
+    <div class="min-h-[30vh] flex justify-around items-center w-full">
+      <div>
+        <a href="#">
+          <h5 class="md:text-4xl text-2xl italic mb-4 md:tracking-[5px]">FLIPPER</h5>
+        </a>
+        <p class="text-sm">Designed by Idrissa AO.</p>
+        <p class="text-sm">© 2025. All rights reserved.</p>
+      </div>
+      <div class="text-2xl gap-3 hidden md:flex md:flex-col">
+        <a href="">Shop</a>
+        <a href="">Downloads</a>
+        <a href="">Blog</a>
+      </div>
+      <div class="flex flex-col text-sm gap-3 md:text-2xl">
+        <a href="">About</a>
+        <a href="">Contact</a>
+        <a href="">Privacy Policy</a>
+      </div>
+      <div class="flex flex-col text-sm gap-2 lg:flex-row lg:gap-5 lg:text-4xl">
+        <a href=""><i class="fa-brands fa-instagram"></i></a>
+        <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+        <a href=""><i class="fa-brands fa-tiktok"></i></a>
+        <a href=""><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
